@@ -1,0 +1,3 @@
+ReqID,Description,Priority,UATCase,Status
+PAY-FR-01,"Lock finalized payroll run against retroactive attendance edits post-approval",Critical,UAT-PY-01,Baseline Approved
+PAY-FR-02,"Provide line-item formula traceability on every employee payslip",High,UAT-PY-03,Baseline Approved
